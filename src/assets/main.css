@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores principales */
+  --color-primary: #EC008B;
+  --color-accent-teal: #00C4CC;
+  --color-accent-purple: #A2238E;
+
+  /* Decorativos */
+  --color-decor-pink: #FBC9E7;
+  --color-bg-light-pink: #FDE6F3;
+  --color-decor-teal: #99E7EB;
+
+  /* Tipografía */
+  --color-text-heading: #1A1A1A;
+  --color-text-subtitle: #333333;
+  --color-text-body: #666666;
+  --color-text-body-dark: #4D4D4D;
+  --color-text-on-primary: #F3F3F3;
+}
+
